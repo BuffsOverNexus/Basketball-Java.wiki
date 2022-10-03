@@ -1,8 +1,8 @@
 # How are events calculated?
 All events are calculated using three principles:
-1. [X] The weighted chance it succeeds
-2. [Y] The weighted chance it could fail
-3. [Z] Weighted random variation unaffiliated with 1. or 2.
+1. (X) The weighted chance it succeeds
+2. (Y) The weighted chance it could fail
+3. (Z) Weighted random variation unaffiliated with 1. or 2.
 Then, when all are calculated, the weights are attributed into a final calculation to determine the success of the event.
 chance of success = (X + Y + Z)%
 
